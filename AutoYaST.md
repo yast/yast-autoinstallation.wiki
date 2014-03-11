@@ -13,7 +13,8 @@ When the documentation department supplies a new tarball containing AutoYaST doc
 * replace old documentation tarball in build service
 
 ### Debugging
-There are several AutoYaST xml files for testing in [https://github.com/yast/yast-autoinstallation/test_xml](https://github.com/yast/yast-autoinstallation/test_xml) 
+There are several AutoYaST xml files for testing in [https://github.com/yast/yast-autoinstallation/tree/master/test_xml](https://github.com/yast/yast-autoinstallation/tree/master/test_xml)
+
 
 Passwords in these files have been replace by the string "pw".
 Most of the files expect /dev/sdb to be present which should be used for the automatic installation.
