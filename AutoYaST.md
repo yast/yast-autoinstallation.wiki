@@ -1,0 +1,19 @@
+### Bugs
+Bugs are reported via bugzilla.novell.com and assigned to autoyast-maintainers@suse.de
+
+### Documentation
+* http://doc.opensuse.org/projects/autoyast/
+* http://users.suse.com/~ug/
+
+### Packaging the Documentation
+When the documentation department supplies a new tarball containing AutoYaST documentation following steps are needed:
+* unpack the tarball
+* make sure the owner of the files is root and file permissions are okay
+* re-generate the tarball with a directory structure like: 'autoyast/index.html'
+* replace old documentation tarball in build service
+
+### Debugging
+There are several AutoYaST xml files for testing in [https://github.com/yast/yast-autoinstallation/test_xml](https://github.com/yast/yast-autoinstallation/test_xml) 
+
+Passwords in these files have been replace by the string "pw".
+Most of the files expect /dev/sdb to be present which should be used for the automatic installation.
