@@ -23,4 +23,4 @@ Most of the files expect /dev/sdb to be present which should be used for the aut
 It makes sense to enable networking if the autoyast.xml should be retrieved from a remote location.
 Boot parameters: `autoyast=http://example.org/autoyast.xml netsetup=dhcp`
 
-If you want to alter files in the installation system before you run YaST or want to collect logs, you can set the boot parameter "startshell=1". You will get a shell prompt as soon as the system is up. When done with changes you simply type `yast`.
+If you want to alter files in the installation system before you run YaST or want to collect logs, you can set the boot parameter `startshell=1`. You will get a shell prompt as soon as the system is up. When done with changes you simply type `yast`.
