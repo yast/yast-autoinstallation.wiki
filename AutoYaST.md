@@ -30,7 +30,7 @@ In case you cannot alter files because it's a read-only file system, you can sim
 
 ```
 cd /usr/share/YaST2
-mv clients.old
+mv clients clients.old
 mkdir clients
 cp clients.old/* clients/
 ```
