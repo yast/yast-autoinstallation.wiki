@@ -27,9 +27,9 @@ If you want to alter files in the installation system before you run YaST or wan
 
 In case you cannot alter files because it's a read-only file system, you can simply rename the subtree, create a writeable subdir and copy files over. E.g.: 
 
-``
+```
 cd /usr/share/YaST2
 mv clients.old
 mkdir clients
 cp clients.old/* clients/
-``
+```
