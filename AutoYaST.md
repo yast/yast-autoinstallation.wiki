@@ -19,7 +19,7 @@ There are several AutoYaST xml files for testing in [https://github.com/yast/yas
 Passwords in these files have been replace by the string "pw".
 Most of the files expect /dev/sdb to be present which should be used for the automatic installation.
 
-### Starting AutoYaST:
+### Starting AutoYaST
 It makes sense to enable networking if the autoyast.xml should be retrieved from a remote location.
 Boot parameters: `autoyast=http://example.org/autoyast.xml netsetup=dhcp`
 
