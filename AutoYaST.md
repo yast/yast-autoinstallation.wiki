@@ -1,6 +1,10 @@
 ### Bugs
 Bugs are reported via bugzilla.novell.com and assigned to autoyast-maintainers@suse.de
 
+### Changing official SLES Documentation
+The official SLES AutoYaST documentation is located on [github](https://github.com/SUSE/doc-sle)
+Changes should only be checked in into the [develop](https://github.com/SUSE/doc-sle/blob/develop/xml/ay_bigfile.xml) branch.
+
 ### Documentation
 * http://doc.opensuse.org/projects/autoyast/
 * http://users.suse.com/~ug/
