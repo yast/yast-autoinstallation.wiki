@@ -4,7 +4,9 @@ See [bsc#1130988](https://bugzilla.suse.com/show_bug.cgi?id=1130988) for some co
 
 All of the tests were performed without `bios_id=0x80`. You can use `edd=off` to prevent bios_id to introduce noise in your experiments, although it didn't work in some of my tests. You can also use EFI.
 
-Martin's scenario - Only one multipath device and only one drive in profile
+## Martin's Scenario
+
+Only one multipath device and only one drive in profile
 
 | start_mp  | type           | MP activated | Device matched               | Note |  
 |-----------|----------------|-----         |------------------------------|------|
@@ -13,7 +15,9 @@ Martin's scenario - Only one multipath device and only one drive in profile
 | true      | CT_DISK        | yes          | first individual disk - sda  | BootStorage err. Missing '/' |
 | true      | CT_DMMULTIPATH | yes          | multipath device             |   |
 
-Imo's scenario A - System with no multipath devices (2 disks)
+## Imo's scenario A
+
+System with no multipath devices (2 disks)
 
 | start_mp  | type (/ + /home) | MP activated | Devices matched              |   
 |-----------|------------------|--------------|------------------------------|
@@ -21,9 +25,11 @@ Imo's scenario A - System with no multipath devices (2 disks)
 | irrelevant| CT_DMMULTIPATH x2| no           | error. Why?                  |   
 | irrelevant| CT_DMMULTIPATH   | no           | first individual disk?       |   
 
-Imo's scenario B - System with 1 regular disk and 1 multipath (in that order?)
+## Imo's scenario B
 
-Important: when multipath is activated, the targetmap contains this
+System with one regular disk and one multipath
+
+Important: when multipath is activated, the targetmap contains this (in that order):
 
 - /dev/mapper/QEMU_HARDDISK_0001 - CT_DMMULTIPATH - devices: (/dev/sdb, /dev/sdc)
 - /dev/mapper/QEMU_HARDDISK_QM00001 - CT_DMMULTIPATH - devices: (/dev/sda)
