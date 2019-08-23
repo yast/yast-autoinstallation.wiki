@@ -1,4 +1,4 @@
-Some experiments that were performed in order to clarify real usage of the drive types `CT_DISK` and `CT_DMMULTIPATH` and of the parameter `general/storage/start_multipath` when importing (i.e. applying) an AutoYaST profile in SLE-12-SP4.
+Some experiments that were performed in order to clarify the real usage of the drive types `CT_DISK` and `CT_DMMULTIPATH` and of the parameter `general/storage/start_multipath` when importing (i.e. applying) an AutoYaST profile in SLE-12-SP4.
 
 See [bsc#1130988](https://bugzilla.suse.com/show_bug.cgi?id=1130988) for some context information.
 
