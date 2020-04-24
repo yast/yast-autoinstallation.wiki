@@ -125,7 +125,18 @@ As we are moving the network configuration completely to the first installation 
 no reason against configuring these modules in the first installation stage only.
 AutoYaST already evaluates if a second installation stage is needed at all. When we are managing to move
 these modules to first installation stage, the second installation stage will be not called. So no YAST environment would be needed in the installed system at all.
+
 (Side note: We must not forget the post-script section)
+
+Following modules have been available for the second stage installation at all while installing SLES15-SP2
+with desktop environment:
+
+"audit", "audit-laf", "auth-client", "lan", "ca_mgm", "auth-server", "proxy", "customer_center", "ldap", "ldap-server", "ldap-client", "dhcp-server", "dns-server", "users", "files", "firewall", "ftp-server", "host", "http-server", "inetd", "iscsi-client", "isns", "kdump", "keyboard", "ldapkrb", "mail", "nfs", "nfs_server", "nis", "nis_server", "ntp-client", "openldap-mirrormode", "printer", "remote", "samba-client", "samba-server", "security", "services-manager", "sound", "squid", "sysconfig", "tftp-server", "timezone", "vpn", "language"
+
+The second installation stage will be activated only if we have YAST modules which still run in second stage only and modules which have been defined by 3rd parties and are not available in the inst-sys.
+
+BUT we must be careful with moving modules from second installation stage to first installation stage because we need these YAST modules in inst-sys installed. We will run into resource problems ?
+
 
 * Hidden features
 
