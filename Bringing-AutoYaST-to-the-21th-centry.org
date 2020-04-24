@@ -31,6 +31,7 @@
   - [[https://trello.com/c/DuVQrJYV/][Do not crash when using a binary as a profile]]
   - Use proper classes (like AutoinstProfile classes in Storage).
 - [[https://trello.com/c/BdE2MUbU/][Configuration Management fixes and usability improvements]]
+- Clone system. If no repo has been enable ask the user to do this.
 
 *** Documentation
 - Deploy images? Are they deprecated? Otherwise, we should document them.
