@@ -95,12 +95,15 @@ Unknown option for command 'file': modname
 *** Why we would like to get rid of it ?
 If we still use the second stage we need the complete YAST stack in order to run it.
 That's often not wanted by the user/customer because this can blow up the system with an
-unneeded YAST installation. Are there other reasons for ?
+unneeded YAST installation. Are there other reasons for it?
 
 *** Why it is a problem to get rid of it ?
 - 3rd party modules which have been defined in the AutoYaST configuration file are not in
   the inst-sys. So they have to be installed at first and have to be run in the installed
   system while the AY second installation stage.
+- ayast_setup https://documentation.suse.com/sles/15-SP1/html/SLES-all/InstalledSystem.html
+  is using the complete second installation workflow in an installed system. It will be used
+  by SAP products in order to set special hardware configuration for different SAP products.
 
 *** Can it converge with firstboot?
 
