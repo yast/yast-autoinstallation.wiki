@@ -137,6 +137,11 @@ The second installation stage will be activated only if we have YAST modules whi
 
 BUT we must be careful with moving modules from second installation stage to first installation stage because we need these YAST modules in inst-sys installed. Will we run into resource problems ?
 
+*** Complete different approach 
+If we do not manage to move all available modules to first installation stage (e.g. due performance/space problems in inst-sys) we could perhaps use another tool like Salt for this task when the system will be booted.  We have already moved the complex stuff like storage, network,... to the first installation stage. Most of the still remaining modules like "nfs", "ftp-server", "printer" are more or less standard configuration stuff with which Salt should not have a problem. So what about extracting AY settings from still missed modules with
+https://github.com/openSUSE/yomi/blob/master/autoyast2yomi and calling YOMI after the system has booted.
+Just a thought. If it is an option we should talk with Alberto :-)
+
 
 * Hidden features
 
