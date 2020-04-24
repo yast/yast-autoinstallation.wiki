@@ -44,7 +44,6 @@
 - [Configuration Management UI][]
 
 *** Open questions
-- Is the separation between 1st and 2nd still needed? Yes, for 3rd party modules. And for anything else? Can it converge with firstboot? Can we move more stuff from 2nd stage to the 1st stage?
 - Identifying the root device
 - Minimal installation (no network, keyboard, etc. during 1st stage). See [[https://trello.com/c/Xetd687P/2936-sp-is-minimalinstallation-still-in-use-remove-it][this card]].
 
@@ -90,6 +89,22 @@ Unknown option for command 'file': modname
 - It applies to system -> calls ~Write~ for auto clients
 - Clones does auto client ~Reset~ and ~Read~. Quite surprisingly, sets ~Modified~.
 - *Apply to system* for a module is not the same as *Apply whole profile* (from the menu). It uses different code path. *Apply whole profile* emulates second stage of autoyast.
+
+** AutoYaST second stage
+
+*** Why we would like to get rid of it ?
+If we still use the second stage we need the complete YAST stack in order to run it.
+That's often not wanted by the user/customer because this can blow up the system with an
+unneeded YAST installation. Are there other reasons for ?
+
+*** Why it is a problem to get rid of it ?
+- 3rd party modules which have been defined in the AutoYaST configuration file are not in
+  the inst-sys. So they have to be installed at first and have to be run in the installed
+  system while the AY second installation stage.
+
+*** Can it converge with firstboot?
+
+*** Can we move more stuff from 2nd stage to the 1st stage?
 
 * Hidden features
 
