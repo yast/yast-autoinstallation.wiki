@@ -135,7 +135,7 @@ with desktop environment:
 
 The second installation stage will be activated only if we have YAST modules which still run in second stage only and modules which have been defined by 3rd parties and are not available in the inst-sys.
 
-BUT we must be careful with moving modules from second installation stage to first installation stage because we need these YAST modules in inst-sys installed. We will run into resource problems ?
+BUT we must be careful with moving modules from second installation stage to first installation stage because we need these YAST modules in inst-sys installed. Will we run into resource problems ?
 
 
 * Hidden features
