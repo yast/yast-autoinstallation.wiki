@@ -120,10 +120,9 @@ Yes, definitely. A normal SLES15-SP2 installation has produced a AutoYaST config
 while new installation workflow:
 lan, firewall, host, keyboard, language, nis, ntp-client, printer, proxy, tftp-server, timezone
 As we are moving the network configuration completely to the first installation stage there should be
-no reason for configuring these modules in the first installation stage only.
+no reason against configuring these modules in the first installation stage only.
 AutoYaST already evaluates if a second installation stage is needed at all. When we are managing to move
-these modules to first installation stage, the second installation stage will be called. So no YAST environment
-would be needed in the installed system at all.
+these modules to first installation stage, the second installation stage will be not called. So no YAST environment would be needed in the installed system at all.
 
 * Hidden features
 
