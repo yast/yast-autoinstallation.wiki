@@ -106,6 +106,13 @@ unneeded YAST installation. Are there other reasons for it?
   by SAP products in order to set special hardware configuration for different SAP products.
 
 *** Can it converge with firstboot?
+Not sure because there are two different general concepts. Firstboot is designed for user action
+whereas AutoYaST will be lead by the AutoYaST configuration file. So if we would like to use firstboot
+instead of second stage installation defined in the AutoYaST configuration file we would have to run
+firstboot in a kind of AutoYaST mode too. Doable but is there really a benefit in comparison of the 
+second stage AY workflow ?
+Besides that we would still need the complete YAST environment in the installed system.
+(See "Why it is a problem to get rid of it ?")
 
 *** Can we move more stuff from 2nd stage to the 1st stage?
 
