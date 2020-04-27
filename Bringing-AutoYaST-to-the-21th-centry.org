@@ -142,7 +142,7 @@ If we do not manage to move all available modules to first installation stage (e
 https://github.com/openSUSE/yomi/blob/master/autoyast2yomi and calling YOMI after the system has booted.
 Just a thought. If it is an option we should talk with Alberto :-)
 
-** Network Status
+* Network Status
 
 Respective client suffers from having different behavior in the 1st stage only and/or second stage AY. In some cases, there is a slightly different behavior, code duplication across different clients (partly caused by switching to network-ng). Also, there is an option which is not clear whether it is still in use (start_immediately)
 
