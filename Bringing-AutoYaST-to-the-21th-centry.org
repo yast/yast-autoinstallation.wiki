@@ -7,7 +7,7 @@
   - [[https://trello.com/c/rAtIROtC/][Message about installing packages is misleading]]
   - [[https://trello.com/c/Bsr7MLcL/][Editing the network configuration looks broken]]
   - [[https://trello.com/c/LZ9MPPDV/][Missing support for Salt integration]]
-  - See the [[UI]] section.
+  - See the [[UI][https://github.com/yast/yast-autoinstallation/wiki/Bringing-AutoYaST-to-the-21th-centry#ui]] section.
 
 *** Features
 - Templating mechanism (ERB, whatever). We need a mechanism to query the system
