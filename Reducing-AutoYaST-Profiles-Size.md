@@ -30,7 +30,7 @@ We have been asked to reduce the AutoYaST profile size. For a regular Tumbleweed
 - **printer:** It is a dump of the cups files (`client.conf` and `cupsd.conf`). Does it make sense?
 - **proxy:** It should not be exported unless the proxy is enabled.
 - **report:** It should not be exported when default values are set.
-- **security:** There are many settings that are spread through several places. But some of them live in ~/usr/etc~, so we could export only the overridden ones.
+- **security:** There are many settings that are spread through several places. But some of them live in `/usr/etc`, so we could export only the overridden ones.
 - **services-manager:** It exports the target and whole list of services (enabled and disabled). We might consider exporting those services which state has changed from the default.
 - **software:** is the `instsource` element deprecated? The rest looks good, as it contains the patterns and additional packages.
 - **ssh_import:** `import` and `copy_config` are set to `false` by default. We could 1) do not export anything or 2) export configuration when an ssh key is available.
