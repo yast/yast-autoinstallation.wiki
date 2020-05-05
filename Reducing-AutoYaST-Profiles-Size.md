@@ -15,7 +15,9 @@ This is a proposal of what should be done with each section:
 - **keyboard:** if not default
 - **language:** if not default
 - **login_settings_:** if any of them is enabled
-- **networking:** ?
+- **networking:**
+  - if the network is configured by NetworkManager, we could save the list of interfaces (unless some udev rule is defined).
+  - if there is no network configuration, we could omit the interfaces list
 - **nis:** only if `ypbind` is installed.
 - **ntp-client:** always
 - **partitioning:** always
