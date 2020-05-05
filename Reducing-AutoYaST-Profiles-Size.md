@@ -23,7 +23,7 @@ This is a proposal of what should be done with each section:
 - **partitioning:** always
 - **printer:** should we keep AY support? Try to check whether the file changed (there are `.default` files).
 - **proxy:** only if enabled
-- **report:** if not default
+- **report:** never (set by user)
 - **security:** keep it by now
 - **services-manager:** only changed services
 - **software:** keep as it is (check the `instsource` element which is not documented)
