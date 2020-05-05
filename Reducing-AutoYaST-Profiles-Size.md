@@ -7,7 +7,7 @@ This is a proposal of what should be done with each section:
 - **add-on:** only if there are add-ons
 - **bootloader:** always
 - **deploy_image_:** never include (set by user)
-- **firewall:** only if there are overriden zones. What about including only those zones?
+- **firewall:** only if there are overridden zones. What about including only those zones?
 - **general:** only `general/mode/confirm`. Not sure about the `signature-handling` elements.
 - **groups:** non-system groups (on demand?)
 - **host:** include the section when no localhost entries are detected (on demand?)
