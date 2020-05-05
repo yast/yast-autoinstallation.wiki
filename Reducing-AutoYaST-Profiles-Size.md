@@ -1,6 +1,35 @@
 We have been asked to reduce the AutoYaST profile size. For a regular Tumbleweed system, it is about 2k lines long. The reason is that it includes too much information.
 
-## Included Data
+## Proposal
+
+This is a proposal of what should be done with each section:
+
+- **add-on:** only if there are add-ons
+- **bootloader:** always
+- **deploy_image_:** never include (set by user)
+- **firewall:** only if there are overriden zones. What about including only those zones?
+- **general:** only `general/mode/confirm`. Not sure about the `signature-handling` elements.
+- **groups:** non-system groups (on demand?)
+- **host:** include the section when no localhost entries are detected (on demand?)
+- **kdump:** only if enabled
+- **keyboard:** if not default
+- **language:** if not default
+- **login_settings_:** if any of them is enabled
+- **networking:** ?
+- **nis:** only if `ypbind` is installed.
+- **ntp-client:** always
+- **partitioning:** always
+- **printer:** should we keep AY support? Try to check whether the file changed (there are `.default` files).
+- **proxy:** only if enabled
+- **report:** if not default
+- **security:** keep it by now
+- **services-manager:** only changed services
+- **software:** keep as it is (check the `instsource` element which is not documented)
+- **ssh_import_:** never (set by user)
+- **timezone:** if not default
+- **user_defaults_:** always unless we have a way to detect the defaults
+
+## Raw Notes
 
 - **add-on:** List of add-ons and repositories. No initial value.
 - **bootloader:** is it possible to find out the &ldquo;default&rdquo; values? Not sure. And as a side note, bear
