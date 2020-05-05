@@ -6,7 +6,7 @@ This is a proposal of what should be done with each section:
 
 - **add-on:** only if there are add-ons
 - **bootloader:** always
-- **deploy_image_:** never include (set by user)
+- **deploy_image:** never include (set by user)
 - **firewall:** only if there are overridden zones. What about including only those zones?
 - **general:** only `general/mode/confirm`. Not sure about the `signature-handling` elements.
 - **groups:** non-system groups (on demand?)
@@ -25,9 +25,9 @@ This is a proposal of what should be done with each section:
 - **security:** keep it by now
 - **services-manager:** only changed services
 - **software:** keep as it is (check the `instsource` element which is not documented)
-- **ssh_import_:** never (set by user)
+- **ssh_import:** never (set by user)
 - **timezone:** if not default
-- **user_defaults_:** always unless we have a way to detect the defaults
+- **user_defaults:** always unless we have a way to detect the defaults
 
 ## Raw Notes
 
